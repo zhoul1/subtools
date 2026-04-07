@@ -1,0 +1,5 @@
+{
+  "name": "subtools - Proxy Aggregator",
+  "description": "A comprehensive dashboard to aggregate, manage, deduplicate, and generate subscriptions for Hysteria2, VLESS, and Trojan nodes. Features AI-powered smart tagging and group management.",
+  "requestFramePermissions": []
+}
